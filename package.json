@@ -1,0 +1,1 @@
+{"dependencies":{"@tanstack/react-query":"5.100.10","lucide-react":"0.469.0","react":"19.2.5","react-dom":"19.2.5"},"description":"Shopping List — named expense lists with totals, synced with Firebase Realtime Database. Static site for GitHub Pages.","name":"shopping-list","private":true,"scripts":{"build":"bun build.mjs"},"type":"module","version":"1.0.0"}
