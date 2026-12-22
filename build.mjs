@@ -28,6 +28,9 @@ if (!result.success) {
 
 copyFileSync("./app.css", "./dist/assets/app.css");
 writeFileSync("./dist/index.html", readFileSync("./index.html", "utf8"));
+copyFileSync("./shopping-list-logo-512.png", "./dist/shopping-list-logo-512.png");
+copyFileSync("./shopping-list-logo-192.png", "./dist/shopping-list-logo-192.png");
+copyFileSync("./manifest.json", "./dist/manifest.json");
 
 for (const o of result.outputs) console.log("built", o.path, `(${o.size} bytes)`);
-console.log("copied dist/assets/app.css, dist/index.html");
+console.log("copied dist/assets/app.css, dist/index.html, dist/shopping-list-logo-512.png, dist/shopping-list-logo-192.png, dist/manifest.json");
